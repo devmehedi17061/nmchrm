@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NMC HRM Solution | Advanced HR Management Platform</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span><span style="color: var(--accent);">NMC</span> HRM Solution</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn btn-primary btn-sm" href="login.html">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero overflow-hidden">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill mb-3">Next-Gen HR Platform</span>
+          <h1 class="display-3 fw-bold mb-4">Smart <span style="color: var(--accent);">HRM</span> Solution
+          </h1>
+          <p class="lead mb-5">Manage employees, attendance, payroll & reports in one place. Streamline your operations
+            and empower your workforce with our data-driven ecosystem.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-primary btn-lg px-4">Request Demo</a>
+            <a href="#" class="btn btn-outline btn-lg px-4">Client Login</a>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="position-relative">
+            <!-- Hero Slider -->
+            <div class="swiper heroSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="assets/images/2.jpg" alt="HR Solutions 1" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/images/3.jpg" alt="HR Solutions 2" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/images/4.jpg" alt="HR Solutions 3" class="img-fluid rounded-4 shadow-lg">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+            <div
+              class="position-absolute bottom-0 start-0 m-4 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary d-none d-md-block"
+              style="max-width: 200px; z-index: 10;" data-aos="zoom-in" data-aos-delay="400">
+              <p class="mb-0 small fw-bold text-dark">"Empowering 500+ global enterprises."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About The System -->
+  <section id="about-system" class="py-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2 class="section-title mb-4">Why Modern HR Needs a <span class="text-primary">Smart Solution</span></h2>
+          <p class="text-muted">Manual HR management is prone to errors, paperwork heavy, and time-consuming. From
+            tedious attendance tracking to complex payroll calculations, legacy systems hold your business back.</p>
+          <div class="row mt-4 g-4">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-file-earmark-diff text-accent fs-4"></i>
+                <span class="fw-semibold">Reduce Paperwork</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-clock-history text-accent fs-4"></i>
+                <span class="fw-semibold">Automated Attendance</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-lightning-charge text-accent fs-4"></i>
+                <span class="fw-semibold">Smart Payroll</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-shield-lock text-accent fs-4"></i>
+                <span class="fw-semibold">Data Security</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="p-5 bg-light rounded-4 border">
+            <h5 class="fw-bold mb-3">The Problem with Manual HR</h5>
+            <ul class="list-unstyled text-muted mb-0">
+              <li class="mb-2"><i class="bi bi-x-circle text-danger me-2"></i> Inaccurate attendance logs</li>
+              <li class="mb-2"><i class="bi bi-x-circle text-danger me-2"></i> Manual error in payroll math</li>
+              <li class="mb-2"><i class="bi bi-x-circle text-danger me-2"></i> Difficulty in generating reports</li>
+              <li><i class="bi bi-x-circle text-danger me-2"></i> Unsecured employee sensitive data</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features -->
+  <section id="features" class="py-5 bg-light">
+    <div class="container py-5">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">Core Features</h2>
+        <p class="text-muted mx-auto" style="max-width: 600px;">Experience the real power of an automated HR ecosystem
+          with
+          our integrated tools.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-people"></i></div>
+            <h5>Employee Management</h5>
+            <p class="text-muted small">Comprehensive database for employee profiles, documents, and history.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-clock-fill"></i></div>
+            <h5>Attendance Tracking</h5>
+            <p class="text-muted small">Real-time check-in/out, biometric integration, and remote logging.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-calendar-event"></i></div>
+            <h5>Leave Management</h5>
+            <p class="text-muted small">Streamlined leave requests, approvals, and balance tracking.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-cash-stack"></i></div>
+            <h5>Payroll System</h5>
+            <p class="text-muted small">Automated salary calculations, tax deductions, and pay slip generation.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-bar-chart-line"></i></div>
+            <h5>Reports & Analytics</h5>
+            <p class="text-muted small">Deep insights into workforce performance and operational costs.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-shield-check"></i></div>
+            <h5>Role & Permissions</h5>
+            <p class="text-muted small">Granular access control for Admins, HR Managers, and Employees.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-5">
+    <div class="container py-5">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">How It Works</h2>
+        <p class="text-muted">Simple steps to digitize your HR operations.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="step-item">
+            <div class="step-number">1</div>
+            <h6 class="fw-bold">Create Account</h6>
+            <p class="small text-muted">Set up your organization profile and departments.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="step-item">
+            <div class="step-number">2</div>
+            <h6 class="fw-bold">Add Employees</h6>
+            <p class="small text-muted">Bulk upload or invite employees to join the platform.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="step-item">
+            <div class="step-number">3</div>
+            <h6 class="fw-bold">Track Attendance</h6>
+            <p class="small text-muted">Monitory daily check-ins and live location logs.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="step-item">
+            <div class="step-number">4</div>
+            <h6 class="fw-bold">Generate Reports</h6>
+            <p class="small text-muted">Get automated payroll and performance insights instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Benefits Section -->
+  <section id="benefits" class="py-5">
+    <div class="container py-5">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="text-muted">The benefits of switching to an intelligent HR system.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-cloud-check"></i></div>
+            <div>
+              <h6 class="fw-bold">Cloud Based</h6>
+              <p class="small text-muted">Access your data securely from anywhere, anytime.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-shield-lock"></i></div>
+            <div>
+              <h6 class="fw-bold">Military-Grade Security</h6>
+              <p class="small text-muted">Your sensitive employee data is encrypted and protected.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-hand-thumbs-up"></i></div>
+            <div>
+              <h6 class="fw-bold">Easy To Use</h6>
+              <p class="small text-muted">Zero learning curve with our intuitive UX design.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-diagram-3"></i></div>
+            <div>
+              <h6 class="fw-bold">Multi Branch Support</h6>
+              <p class="small text-muted">Manage multiple offices from a single master dashboard.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-graph-up-arrow"></i></div>
+            <div>
+              <h6 class="fw-bold">Real-Time Reporting</h6>
+              <p class="small text-muted">Instantly generated insights for data-backed decisions.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="600">
+          <div class="d-flex gap-3">
+            <div class="fs-1 text-primary"><i class="bi bi-headset"></i></div>
+            <div>
+              <h6 class="fw-bold">24/7 Support</h6>
+              <p class="small text-muted">Our experts are always here to help you scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Task Management Section -->
+  <section id="tasks" class="task-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">Task Management</h2>
+        <p class="text-muted mx-auto" style="max-width: 600px;">Track, manage, and collaborate on organizational tasks
+          with precision and efficiency.</p>
+      </div>
+
+      <!-- View Controls -->
+      <div class="task-view-controls" data-aos="fade-up" data-aos-delay="100">
+        <button class="task-view-btn active"><i class="bi bi-list-ul"></i> List View</button>
+        <button class="task-view-btn"><i class="bi bi-grid-3x3-gap"></i> Board View</button>
+        <button class="task-view-btn"><i class="bi bi-calendar3"></i> Timeline</button>
+      </div>
+
+      <div class="task-list-wrapper" data-aos="fade-up" data-aos-delay="200">
+        <!-- Task 1 -->
+        <div class="task-card">
+          <div class="task-info-group">
+            <div class="task-status-indicator status-progress" title="In Progress"></div>
+            <div class="task-content">
+              <span class="task-name">Q4 Employee Performance Review</span>
+              <div class="task-metadata">
+                <div class="task-meta-item">
+                  <i class="bi bi-person-circle"></i>
+                  <span>HR Department</span>
+                </div>
+                <div class="task-meta-item">
+                  <i class="bi bi-calendar-check"></i>
+                  <span>Due: Oct 30, 2025</span>
+                </div>
+                <div class="badge-priority priority-high">High Priority</div>
+              </div>
+            </div>
+          </div>
+          <div class="task-action-buttons">
+            <button class="btn-view-pdf"
+              data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"><i
+                class="bi bi-file-pdf"></i> View PDF</button>
+            <button class="btn-details">Details</button>
+          </div>
+        </div>
+
+        <!-- Task 2 -->
+        <div class="task-card">
+          <div class="task-info-group">
+            <div class="task-status-indicator status-todo" title="To Do"></div>
+            <div class="task-content">
+              <span class="task-name">New Employee Onboarding Kit</span>
+              <div class="task-metadata">
+                <div class="task-meta-item">
+                  <i class="bi bi-person-circle"></i>
+                  <span>Operations Team</span>
+                </div>
+                <div class="task-meta-item">
+                  <i class="bi bi-calendar-check"></i>
+                  <span>Due: Nov 05, 2025</span>
+                </div>
+                <div class="badge-priority priority-medium">Medium Priority</div>
+              </div>
+            </div>
+          </div>
+          <div class="task-action-buttons">
+            <button class="btn-view-pdf"
+              data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"><i
+                class="bi bi-file-pdf"></i> View PDF</button>
+            <button class="btn-details">Details</button>
+          </div>
+        </div>
+
+        <!-- Task 3 -->
+        <div class="task-card">
+          <div class="task-info-group">
+            <div class="task-status-indicator status-completed" title="Completed"></div>
+            <div class="task-content">
+              <span class="task-name">Annual Tax Documentation Update</span>
+              <div class="task-metadata">
+                <div class="task-meta-item">
+                  <i class="bi bi-person-circle"></i>
+                  <span>Finance Unit</span>
+                </div>
+                <div class="task-meta-item">
+                  <i class="bi bi-calendar-check text-success"></i>
+                  <span class="text-success">Completed: Oct 15</span>
+                </div>
+                <div class="badge-priority priority-low">Low Priority</div>
+              </div>
+            </div>
+          </div>
+          <div class="task-action-buttons">
+            <button class="btn-view-pdf"
+              data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"><i
+                class="bi bi-file-pdf"></i> View PDF</button>
+            <button class="btn-details">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5" data-aos="fade-up">
+        <a href="#" class="btn btn-primary">Go to Dashboard</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5 bg-light">
+    <div class="container py-5">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="text-muted">Trusted by HR leaders across the globe.</p>
+      </div>
+      <div class="swiper testimonialSwiper" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="service-card text-center h-100">
+              <p class="mb-4">"This system transformed our HR department. Automated payroll alone saved us 20 hours a
+                month."</p>
+              <div class="d-flex align-items-center justify-content-center gap-2">
+                <span class="fw-bold">Sarah Jenkins</span>
+                <span class="small text-muted">| HR Director, TechFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="service-card text-center h-100">
+              <p class="mb-4">"The attendance tracking is flawless. Even our remote employees find it incredibly easy to
+                use."</p>
+              <div class="d-flex align-items-center justify-content-center gap-2">
+                <span class="fw-bold">James Wilson</span>
+                <span class="small text-muted">| COO, Global Logistics</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="service-card text-center h-100">
+              <p class="mb-4">"Finally, an HR tool that actually provides meaningful reports. Our analytics have never
+                been better."</p>
+              <div class="d-flex align-items-center justify-content-center gap-2">
+                <span class="fw-bold">Linda Chen</span>
+                <span class="small text-muted">| CEO, Innovate Hub</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="service-card text-center h-100">
+              <p class="mb-4">"I am very happy with the service provided by HRM Solutions. The team is very professional
+                and the platform is very user-friendly."</p>
+              <div class="d-flex align-items-center justify-content-center gap-2">
+                <span class="fw-bold">Mynul Islam</span>
+                <span class="small text-muted">| CEO, Innovate Hub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination mt-5 position-relative"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News Section -->
+  <section id="news" class="py-5">
+    <div class="container py-5">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title">Latest Updates</h2>
+        <p class="text-muted">Stay informed with the latest trends and news in HR technology.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="news-card h-100">
+            <div class="news-img"
+              style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800');">
+            </div>
+            <div class="news-content">
+              <div class="news-date">
+                <i class="bi bi-calendar3 me-1"></i> Oct 24, 2025
+              </div>
+              <h5 class="fw-bold mb-3">AI and the Future of HR Management</h5>
+              <p class="text-muted small mb-4">Discover how artificial intelligence is reshaping recruitment and
+                employee engagement strategies in modern enterprises.</p>
+              <a href="#" class="btn btn-link p-0 text-decoration-none fw-bold">Read More <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="news-card h-100">
+            <div class="news-img"
+              style="background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800');">
+            </div>
+            <div class="news-content">
+              <div class="news-date">
+                <i class="bi bi-calendar3 me-1"></i> Nov 12, 2025
+              </div>
+              <h5 class="fw-bold mb-3">Maximizing Remote Team Productivity</h5>
+              <p class="text-muted small mb-4">Essential tools and techniques for managing remote teams effectively
+                while maintaining high employee morale.</p>
+              <a href="#" class="btn btn-link p-0 text-decoration-none fw-bold">Read More <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="news-card h-100">
+            <div class="news-img"
+              style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800');">
+            </div>
+            <div class="news-content">
+              <div class="news-date">
+                <i class="bi bi-calendar3 me-1"></i> Dec 05, 2025
+              </div>
+              <h5 class="fw-bold mb-3">Data-Driven HR: Why it Matters</h5>
+              <p class="text-muted small mb-4">How leveraging workforce analytics can lead to better decision-making and
+                improved organizational growth.</p>
+              <a href="#" class="btn btn-link p-0 text-decoration-none fw-bold">Read More <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-5 bg-light">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-lg-4" data-aos="fade-right">
+          <h2 class="section-title mb-4">Frequently Asked Questions</h2>
+          <p class="text-muted">Everything you need to know about our HR Solution.</p>
+          <a href="#" class="btn btn-link text-decoration-none fw-bold p-0 mt-3">Check Help Center <i
+              class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                  Is my employee data secure?
+                </button>
+              </h2>
+              <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, we use industry-standard AES-256 encryption for all sensitive data and comply with global privacy
+                  regulations.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                  Can I manage multiple departments or branches?
+                </button>
+              </h2>
+              <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Absolutely. Our system is designed for multi-branch management with granular role-based access for
+                  each
+                  department.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                  Is payroll calculation fully automated?
+                </button>
+              </h2>
+              <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, it integrates attendance data, tax settings, and leave records to calculate net pay with a single
+                  click.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">
+                  Where can I see the platform documentation?
+                </button>
+              </h2>
+              <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  You can access our detailed platform documentation and user guides directly here:
+                  <div class="mt-3">
+                    <button class="btn btn-outline-primary btn-sm btn-view-pdf"
+                      data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">
+                      <i class="bi bi-file-pdf me-1"></i> View Documentation PDF
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Section -->
+  <section id="contact" class="py-5">
+    <div class="container py-5">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5" data-aos="fade-right">
+          <h2 class="section-title mb-4">Ready to Transform Your Workplace?</h2>
+          <p class="text-muted mb-5">Join hundreds of companies scaling with our HR solutions. Request a live demo
+            today.</p>
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="fs-4 text-primary"><i class="bi bi-envelope-at"></i></div>
+            <div>
+              <p class="mb-0 small text-muted">Email us</p>
+              <h6 class="fw-bold mb-0">hello@nmchrm.com</h6>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <div class="fs-4 text-primary"><i class="bi bi-telephone"></i></div>
+            <div>
+              <p class="mb-0 small text-muted">Call us</p>
+              <h6 class="fw-bold mb-0">+1 (234) 567-890</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+          <div class="p-5 bg-white rounded-4 shadow-lg border">
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold small">Full Name</label>
+                  <input type="text" class="form-control" placeholder="John Doe">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold small">Company Name</label>
+                  <input type="text" class="form-control" placeholder="Acme Inc.">
+                </div>
+                <div class="col-md-12">
+                  <label class="form-label fw-semibold small">Email Address</label>
+                  <input type="email" class="form-control" placeholder="john@example.com">
+                </div>
+                <div class="col-md-12">
+                  <label class="form-label fw-semibold small">How can we help?</label>
+                  <textarea class="form-control" rows="4" placeholder="Tell us about your needs..."></textarea>
+                </div>
+                <div class="col-md-12">
+                  <button type="submit" class="btn btn-primary w-100 py-3 mt-3">Request Free Demo</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="text-white">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <h4 class="fw-bold mb-4 d-flex align-items-center gap-2">
+            <span><span style="color: var(--accent);">NMC</span> HRM Solution</span>
+          </h4>
+          <p class="footer-text">Empowering organizations through innovative human resource management and strategic
+            talent solutions.</p>
+          <div class="social-links">
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 offset-lg-2">
+          <h6 class="fw-bold mb-4">Quick Links</h6>
+          <ul class="list-unstyled footer-text">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none text-reset">Home</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none text-reset">About Us</a></li>
+            <li class="mb-2"><a href="services.html" class="text-decoration-none text-reset">Services</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-decoration-none text-reset">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-bold mb-4">Contact Info</h6>
+          <ul class="list-unstyled footer-text small">
+            <li class="mb-3 d-flex align-items-start gap-3">
+              <i class="bi bi-geo-alt text-primary mt-1"></i>
+              <span>123 Business Avenue, Suite 500<br>New York, NY 10001</span>
+            </li>
+            <li class="mb-3 d-flex align-items-center gap-3">
+              <i class="bi bi-telephone text-primary"></i>
+              <span>+1 (234) 567-890</span>
+            </li>
+            <li class="mb-3 d-flex align-items-center gap-3">
+              <i class="bi bi-envelope text-primary"></i>
+              <span>hello@nmchrm.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary opacity-25">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 footer-text small">© 2026 NMC HRM Solution. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0 footer-text small">hello@nmchrm.com | 1 (234) 567-890</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-sm');
+        navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+      } else {
+        navbar.classList.remove('shadow-sm');
+        navbar.style.background = 'rgba(255, 255, 255, 0.8)';
+      }
+    });
+    // Task View Toggles
+    const taskBtns = document.querySelectorAll('.task-view-btn');
+    taskBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        taskBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        // Add logic here to switch views if needed in the future
+      });
+    });
+
+    // PDF Viewer Logic
+    const pdfModal = new bootstrap.Modal(document.getElementById('pdfModal'));
+    const pdfFrame = document.getElementById('pdfFrame');
+    const viewPdfBtns = document.querySelectorAll('.btn-view-pdf');
+
+    viewPdfBtns.forEach(btn => {
+      btn.addEventListener('click', function () {
+        const pdfUrl = this.getAttribute('data-pdf');
+        if (pdfUrl) {
+          pdfFrame.src = pdfUrl;
+          pdfModal.show();
+        }
+      });
+    });
+
+    // Reset iframe src when modal is closed to stop loading
+    document.getElementById('pdfModal').addEventListener('hidden.bs.modal', function () {
+      pdfFrame.src = '';
+    });
+  </script>
+
+  <!-- PDF Viewer Modal -->
+  <div class="modal fade" id="pdfModal" tabindex="-1" aria-labelledby="pdfModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg" style="border-radius: 20px; overflow: hidden;">
+        <div class="modal-header bg-primary text-white border-0 py-3">
+          <h5 class="modal-title fw-bold" id="pdfModalLabel"><i class="bi bi-file-pdf me-2"></i> Document Viewer</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0" style="height: 80vh;">
+          <iframe id="pdfFrame" src="" width="100%" height="100%" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
